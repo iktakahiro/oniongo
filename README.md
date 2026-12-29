@@ -524,8 +524,8 @@ make buf-generate
 # Generate Ent ORM code
 make ent-generate
 
-# Create a new Ent schema (e.g., name=Todo)
-make ent-new name=Todo
+# Create a new Ent schema (e.g., name=Label; the name must not already exist)
+make ent-new name=Label
 
 # Generate mocks for testing
 make mockgen

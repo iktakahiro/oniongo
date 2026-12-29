@@ -524,8 +524,8 @@ make buf-generate
 # Ent ORM のコードを生成
 make ent-generate
 
-# 新しい Ent スキーマを作成（例: name=Todo）
-make ent-new name=Todo
+# 新しい Ent スキーマを作成（例: name=Label。既存のスキーマ名は指定できません）
+make ent-new name=Label
 
 # テスト用のモックを生成
 make mockgen
